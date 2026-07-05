@@ -1,0 +1,19 @@
+# .gitignore — base IZIDEV, À ADAPTER À LA STACK en session de cadrage
+# (on AJOUTE des lignes selon l'outillage réel ; on ne retire pas la section secrets).
+
+# --- Secrets : jamais commités. `.env.example` (valeurs factices ou vides, jamais réelles) est le SEUL committé.
+.env
+.env.*
+!.env.example
+
+# --- Dépendances & artefacts de build (adapter : venv/, target/, vendor/…)
+node_modules/
+dist/
+build/
+
+# --- OS & éditeurs
+.DS_Store
+Thumbs.db
+
+# --- Notes de travail locales, non versionnées (tout ce qui compte va dans docs/)
+*.local.md

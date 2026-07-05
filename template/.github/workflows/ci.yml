@@ -1,0 +1,65 @@
+# CI — les garde-fous exécutables de la constitution (AGENTS.md).
+#
+# Règle : on AJOUTE des garde-fous, on n'en retire JAMAIS — et on n'en affaiblit
+# aucun « pour aller plus vite ». Retirer un check = décision consignée + GO humain.
+#
+# Honnêteté sur la couverture : une PR verte ne prouve que ce que la CI vérifie.
+# Listez ICI ce que la CI ne vérifie PAS encore, pour ne jamais confondre
+# « CI verte » et « prouvé » :
+#   - preuves d'exécution réelle (parcours cliqués, données réelles) : hors CI,
+#     exigées dans la PR (AGENTS.md §5) ;
+#   - <à compléter : gates dépendant d'un environnement — e2e, audits de la
+#     base de données, etc.>
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ---------------------------------------------------------------------------
+  # Job 1 — secrets : ACTIF DÈS LE JOUR 1, avant tout code applicatif.
+  # gitleaks scanne l'historique complet (d'où fetch-depth: 0). Selon la doc de
+  # gitleaks/gitleaks-action, une licence (secret GITLEAKS_LICENSE) peut être
+  # requise pour les organisations — à vérifier sur cette doc à l'activation.
+  # ---------------------------------------------------------------------------
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}  # si requis (organisations — voir doc gitleaks-action)
+
+  # ---------------------------------------------------------------------------
+  # Job 2 — gates : À ADAPTER À LA STACK en session de cadrage, puis dé-commenter.
+  # Tout invariant vérifiable statiquement devient un check : lint, typecheck,
+  # tests, build, conventions de nommage… Une PR rouge ne se merge JAMAIS.
+  # Reportez les commandes exactes dans AGENTS.md §7 (source unique).
+  # ---------------------------------------------------------------------------
+  # gates:
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - name: Environnement ({{STACK}})
+  #       run: echo "À adapter — ex. actions/setup-node, actions/setup-python…"
+  #     - name: Lint
+  #       run: echo "À adapter — ex. npm run lint / ruff check ."
+  #     - name: Typecheck
+  #       run: echo "À adapter — ex. npm run typecheck / mypy ."
+  #     - name: Tests
+  #       run: echo "À adapter — ex. npm test / pytest"
+  #     - name: Build
+  #       run: echo "À adapter — ex. npm run build"
