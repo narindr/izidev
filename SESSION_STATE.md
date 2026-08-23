@@ -15,16 +15,19 @@
   verte sur `main` (run n°3).
 - **Licence MIT et copyright « narindr » confirmés par le PO** dans le chat,
   re-consignés le jour même : décision **M-009** (lève la réserve de M-005).
+- **Vérification finale** (après suppression des branches mergées par le PO) :
+  une seule branche (`main`), zéro PR ouverte, CI verte. Quickstart testé par
+  exécution : `degit` 3.8.0 **casse les symlinks** de `.claude/skills/`
+  (réécrits en absolu vers son cache supprimé) ; `cp -r` depuis un clone les
+  préserve → README et guide corrigés (clone d'abord, degit renvoyé à la
+  réparation du §3 du guide).
 
 **Prochaines étapes** :
 
-1. Ménage manuel : supprimer sur GitHub les deux branches mergées
-   (`claude/dev-methodology-framework-tfaqdk`, `claude/izidev-repo-setup-f3tqza`)
-   — bouton « Delete branch » sur les PR ; les droits de push de la session de
-   consolidation ne le permettaient pas (§8.6).
-2. Premier usage réel : copier le kit (`npx degit narindr/izidev/template
-   mon-projet`) et dérouler [guides/DEMARRER_UN_PROJET.md](guides/DEMARRER_UN_PROJET.md).
-3. Traduction anglaise éventuelle (non décidée — le README porte déjà une
+1. Premier usage réel : copier le kit (clone + `cp -r izidev/template/.`,
+   voir [guides/DEMARRER_UN_PROJET.md](guides/DEMARRER_UN_PROJET.md)) et
+   dérouler la session de cadrage.
+2. Traduction anglaise éventuelle (non décidée — le README porte déjà une
    section « About » en anglais).
 
 ---

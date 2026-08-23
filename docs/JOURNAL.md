@@ -37,4 +37,10 @@
   levée. Le framework v1 est opérationnel.
 - [méta] Suppression des branches mergées impossible depuis la session (droits
   de push limités à sa branche) — reportée en action manuelle
-  ([SESSION_STATE.md](../SESSION_STATE.md)).
+  ([SESSION_STATE.md](../SESSION_STATE.md)) ; faite par le PO dans la foulée.
+- **Vérification finale** : une seule branche (`main`), zéro PR ouverte, CI
+  verte. Quickstart testé par exécution : `npx degit` (3.8.0) réécrit les
+  symlinks de `.claude/skills/` en chemins absolus vers son cache supprimé →
+  liens morts ; `cp -r` depuis un clone les préserve. README et guide
+  corrigés : clone + `cp -r` en première option, degit renvoyé à la
+  réparation du §3 du guide (fait daté du 2026-08-23).

@@ -31,8 +31,9 @@ pour être lue par les deux.
 
 ```bash
 # Copier le kit dans un projet neuf (les dotfiles comptent !)
-npx degit narindr/izidev/template mon-projet
-# ou, depuis un clone : cp -r izidev/template/. mon-projet/
+git clone https://github.com/narindr/izidev.git && cp -r izidev/template/. mon-projet/
+# ou : npx degit narindr/izidev/template mon-projet
+#      (puis réparer les symlinks de skills — guide, §3 : degit les casse)
 ```
 
 Puis : remplir les placeholders `{{…}}`, vérifier les symlinks de skills, et

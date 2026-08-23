@@ -27,12 +27,14 @@ Créez un repo **vide** sur votre forge, puis copiez le contenu de
 [template/](../template/AGENTS.md) dedans :
 
 ```bash
-# Option A — degit (sans cloner izidev)
-npx degit narindr/izidev/template {{PROJET}}
-
-# Option B — copie depuis un clone d'izidev
+# Option A — copie depuis un clone d'izidev (préserve les symlinks de skills)
 git clone https://github.com/narindr/izidev.git
 cp -r izidev/template/. {{PROJET}}/     # le « /. » copie AUSSI les dotfiles
+
+# Option B — degit (sans cloner izidev) : recréez ENSUITE les symlinks (§3) —
+# degit les réécrit en chemins absolus vers son cache, supprimé après la copie
+# (degit 3.8.0, vérifié par exécution le 2026-08-23)
+npx degit narindr/izidev/template {{PROJET}}
 ```
 
 ⚠️ **Les dotfiles comptent.** `cp -r template/* dest/` les perdrait. Vérifiez
@@ -136,8 +138,9 @@ ls -l .claude/skills
 #   demarrer-session -> ../../.agents/skills/demarrer-session
 ```
 
-Si les liens sont arrivés cassés ou transformés en fichiers texte (copie sur
-un système sans symlinks), recréez-les :
+Si les liens sont arrivés cassés (copie via degit — constaté avec degit 3.8.0
+le 2026-08-23 — ou sur un système sans symlinks) ou transformés en fichiers
+texte, recréez-les :
 
 ```bash
 cd .claude/skills
