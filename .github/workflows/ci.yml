@@ -1,0 +1,38 @@
+# CI izidev — garde-fou exécutable minimal.
+#
+# Règle (AGENTS.md §4) : on AJOUTE des garde-fous, on n'en retire JAMAIS.
+#
+# Le job `links` vérifie tous les liens RELATIFS des fichiers Markdown avec
+# lychee en mode --offline : seuls les chemins locaux sont résolus, les URLs
+# externes ne sont pas contactées et ne peuvent donc pas casser le build.
+# `--hidden` est indispensable : sans lui, lychee saute les dossiers cachés et
+# les 8 SKILL.md de `template/.agents/` échappent au contrôle (vérifié avec
+# lychee v0.24.2, version épinglée par lychee-action@v2, le 2026-08-23).
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  links:
+    name: Liens Markdown relatifs (lychee --offline)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Vérifier les liens relatifs des .md
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline --no-progress --hidden './**/*.md'
+          fail: true
