@@ -20,7 +20,8 @@
 - [ ] `SESSION_STATE.md` lu · [ ] spec lue en entier · [ ] board + R-1→R-6 lus
 - [ ] **Claim anti-doublon** : ma ligne du board n'était pas déjà `EN COURS`
       chez un autre porteur → passée à `EN COURS`
-- [ ] Étape 0 (si jeton porté) : état RÉEL de la ressource vérifié par l'outillage
+- [ ] Étape 0 (si ressource exclusive touchée — jeton porté ou écriture R-3) :
+      état RÉEL de la ressource vérifié par l'outillage
 
 ## §3 — Arbitrages reçus (ne pas re-demander)
 

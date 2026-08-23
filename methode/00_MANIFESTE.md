@@ -133,9 +133,13 @@ courant non borné, onboarding humain absent, sécurité traitée en aval) sont
 corrigées dans IZIDEV.
 
 **De la BMAD Method.** IZIDEV emprunte à BMAD (v6.10.0, examinée par installation
-locale le 2026-07-05) quatre patterns : le document de travail autosuffisant, le
-gate de readiness PASS/CONCERNS/FAIL, les deux routes (complète et rapide) et le
-triage de revue adversariale. Elle en rejette les personas nommées et la cérémonie.
+locale le 2026-07-05) quatre patterns structurants — le document de travail
+autosuffisant, le gate de readiness PASS/CONCERNS/FAIL, les deux routes (complète
+et rapide), le triage de revue adversariale — et en adapte des techniques
+ponctuelles, créditées là où elles servent : liste des huit pièges, structure en
+trois chasseurs et menu d'élicitation ([04_QUALITE.md](04_QUALITE.md)),
+dégradation gracieuse des skills ([08_MULTI_OUTILS_IA.md](08_MULTI_OUTILS_IA.md))
+(M-008). Elle en rejette les personas nommées et la cérémonie.
 
 **Du retour d'expérience Atlassian.** La maintenabilité comme objectif, le churn
 comme signal, les runbooks et l'onboarding dans la définition de fini, et la

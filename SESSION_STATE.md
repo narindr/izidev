@@ -6,6 +6,33 @@
 
 ---
 
+> **SESSION 2026-08-23 (consolidation) — REPO MIS EN ORDRE : CI `links` verte constatée sur la PR d'ouverture · audit exhaustif (9 findings corrigés) · M-008 consignée — PROCHAINE ÉTAPE : GO de merge du PO (+ confirmation licence MIT, M-005)**
+
+**Livré (cette session)** :
+
+- Constat : la CI `links` de la PR d'ouverture est passée au **vert** dès le
+  2026-07-05 — l'étape 2 du bloc précédent était faite, jamais consignée.
+- Audit multi-angles du framework (CI, skills, template, cohérence transverse) :
+  9 findings confirmés, 0 réfuté, **tous corrigés** — dont : couverture réelle
+  de la CI liens (`--hidden`, sans quoi les 8 SKILL.md de `.agents/` échappaient
+  au contrôle), portée réelle du scan gitleaks documentée + `workflow_dispatch`
+  pour l'historique complet, ordre durcissement → ouverture des paliers
+  ([template/docs/GO_LIVE.md](template/docs/GO_LIVE.md)), recette avant chaque
+  bascule, périmètre de l'Étape 0 (écritures R-3), interdit linguistique aligné
+  sur M-001, crédits BMAD réconciliés (**M-008**), source gitleaks datée.
+- Détail des corrections : [docs/JOURNAL.md](docs/JOURNAL.md), entrée du jour.
+
+**Prochaines étapes** :
+
+1. **GO du PO** : merger la PR de consolidation (framework v1 + correctifs),
+   fermer la PR d'ouverture qu'elle contient et remplace, supprimer la branche
+   `claude/dev-methodology-framework-tfaqdk` (ménage, §8.6 du kit).
+2. **Confirmation de la licence MIT** (M-005) — toujours en attente.
+3. Traduction anglaise éventuelle (non décidée — le README porte déjà une
+   section « About » en anglais).
+
+---
+
 > **SESSION 2026-07-05 (conception) — FRAMEWORK v1 RÉDIGÉ : `methode/` 13 docs · `template/` complet (constitution, docs, 8 skills portables, CI) · `guides/` 6 docs · dogfooding racine + CI liens — PROCHAINE ÉTAPE : retours de Ravel (PO)**
 
 **Livré (cette session)** :

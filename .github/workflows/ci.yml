@@ -5,6 +5,9 @@
 # Le job `links` vérifie tous les liens RELATIFS des fichiers Markdown avec
 # lychee en mode --offline : seuls les chemins locaux sont résolus, les URLs
 # externes ne sont pas contactées et ne peuvent donc pas casser le build.
+# `--hidden` est indispensable : sans lui, lychee saute les dossiers cachés et
+# les 8 SKILL.md de `template/.agents/` échappent au contrôle (vérifié avec
+# lychee v0.24.2, version épinglée par lychee-action@v2, le 2026-08-23).
 
 name: CI
 
@@ -31,5 +34,5 @@ jobs:
       - name: Vérifier les liens relatifs des .md
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --offline --no-progress './**/*.md'
+          args: --offline --no-progress --hidden './**/*.md'
           fail: true

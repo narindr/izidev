@@ -225,10 +225,12 @@ Le fichier [.github/workflows/ci.yml](../template/.github/workflows/ci.yml)
 du kit contient deux jobs :
 
 1. **`secrets`** (gitleaks) — **actif dès le premier push**, avant tout code
-   applicatif. Selon la doc de `gitleaks/gitleaks-action`, une licence (secret
-   `GITLEAKS_LICENSE`) peut être requise pour les organisations GitHub — à
-   vérifier sur cette doc au moment de l'activation (le commentaire du fichier
-   vous y renvoie). Vérifiez dans l'onglet Actions que le job passe au vert.
+   applicatif. Sur push et PR, il scanne les commits concernés ; le scan de
+   l'historique **complet** se lance à la main (workflow_dispatch, onglet
+   Actions) — exigé au plus tard par la checklist de durcissement. Selon la doc
+   de `gitleaks/gitleaks-action` (consultée le 2026-08-23), une licence (secret
+   `GITLEAKS_LICENSE`) est requise pour les organisations GitHub, pas pour les
+   comptes personnels. Vérifiez dans l'onglet Actions que le job passe au vert.
 2. **`gates`** — commenté, à adapter **en fin de cadrage** : dé-commentez et
    remplacez les `echo` par les commandes réelles de votre stack (lint,
    typecheck, tests, build), reportées à l'identique dans `AGENTS.md` §7

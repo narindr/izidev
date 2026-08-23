@@ -13,3 +13,20 @@
 - Rédaction intégrale : `methode/` (13 docs), `template/` (kit + 8 skills
   portables), `guides/` (6 docs), racine + CI liens. Décisions **M-001 → M-007**
   consignées ([DECISIONS.md](DECISIONS.md)) ; revue de cohérence avant PR.
+
+## 2026-08-23 — **Consolidation et mise en ordre** (session d'audit, PR de consolidation)
+
+- Constat : premier passage **vert** de la CI `links` sur la PR d'ouverture
+  (le 2026-07-05, jamais consigné). Audit multi-angles (CI, skills, template,
+  cohérence transverse) : **9 findings confirmés, 0 réfuté**, tous corrigés.
+- Corrections : `--hidden` sur la CI liens (les 8 SKILL.md de `.agents/`
+  échappaient au glob — vérifié par exécution de lychee v0.24.2) ; portée réelle
+  du scan gitleaks documentée + `workflow_dispatch` pour l'historique complet +
+  annotations de PR désactivées (moindre privilège) ; paliers GO_LIVE réordonnés
+  (durcissement AVANT ouverture) ; recette exigée avant chaque bascule ;
+  Étape 0 étendue aux écritures R-3 (3 fichiers du kit) ; interdit linguistique
+  du AGENTS.md racine aligné sur M-001 ; crédits BMAD réconciliés (**M-008**) ;
+  fait de licence gitleaks re-vérifié et daté (2026-08-23).
+- [méta] La branche de la PR d'ouverture est contenue telle quelle dans la PR de
+  consolidation ; le remote ne gardera que `main` + branches à PR ouverte après
+  merge (§8.6).

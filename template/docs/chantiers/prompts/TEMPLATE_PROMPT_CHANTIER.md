@@ -37,8 +37,9 @@ SESSION_STATE.md / JOURNAL.md / GO_LIVE.md (R-4 : domaine de l'ORCH).
 AU DÉMARRAGE : claim anti-doublon (ta ligne du board pas déjà EN COURS chez un
 autre porteur — sinon STOP et signale-le) → ligne à EN COURS → créer
 docs/chantiers/C-XX.md depuis docs/chantiers/TEMPLATE_CHANTIER.md → branche →
-PR draft TÔT. Étape 0 si jeton : vérifier l'état RÉEL de la ressource par
-l'outillage ; outillage indisponible → s'arrêter et le dire.
+PR draft TÔT. Étape 0 si ressource exclusive touchée (jeton porté ou écriture
+R-3) : vérifier l'état RÉEL de la ressource par l'outillage ; outillage
+indisponible → s'arrêter et le dire.
 
 FINI = TOUT ceci, prouvé :
 - checklist de la spec §3 : chaque case ✅ par EXÉCUTION RÉELLE, preuve collée

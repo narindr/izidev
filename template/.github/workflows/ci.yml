@@ -17,6 +17,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch: # déclenche le scan de l'historique COMPLET (voir job `secrets`)
 
 permissions:
   contents: read
@@ -28,9 +29,14 @@ concurrency:
 jobs:
   # ---------------------------------------------------------------------------
   # Job 1 — secrets : ACTIF DÈS LE JOUR 1, avant tout code applicatif.
-  # gitleaks scanne l'historique complet (d'où fetch-depth: 0). Selon la doc de
-  # gitleaks/gitleaks-action, une licence (secret GITLEAKS_LICENSE) peut être
-  # requise pour les organisations — à vérifier sur cette doc à l'activation.
+  # Portée réelle (code de gitleaks/gitleaks-action v2, consulté le 2026-08-23) :
+  # sur push et pull_request, gitleaks ne scanne QUE les commits poussés / de la
+  # PR ; l'historique COMPLET n'est scanné que sur déclenchement manuel
+  # (workflow_dispatch, onglet Actions) — à lancer au moins avant toute
+  # ouverture à de vrais utilisateurs (cadrage/04_SECURITE_ACCES.md §5).
+  # fetch-depth: 0 fournit l'historique nécessaire aux deux modes. Une licence
+  # (secret GITLEAKS_LICENSE) est requise pour les organisations GitHub, pas
+  # pour les comptes personnels (doc gitleaks-action, consultée le 2026-08-23).
   # ---------------------------------------------------------------------------
   secrets:
     runs-on: ubuntu-latest
@@ -41,7 +47,11 @@ jobs:
       - uses: gitleaks/gitleaks-action@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}  # si requis (organisations — voir doc gitleaks-action)
+          # Annotations de PR désactivées : elles exigeraient pull-requests: write
+          # sur le token — on le garde en lecture seule (moindre privilège, §9).
+          # Le job reste rouge sur toute fuite détectée.
+          GITLEAKS_ENABLE_COMMENTS: "false"
+          # GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}  # si requis (organisations)
 
   # ---------------------------------------------------------------------------
   # Job 2 — gates : À ADAPTER À LA STACK en session de cadrage, puis dé-commenter.

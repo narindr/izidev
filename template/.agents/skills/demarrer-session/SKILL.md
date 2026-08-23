@@ -44,7 +44,7 @@ par l'ID : `C-XX`, `ORCH-n`…). S'il est ambigu, le demander avant de continuer
    PR draft ouverte par quelqu'un d'autre, **s'arrêter immédiatement et le
    signaler dans le chat** — un chantier = UNE seule session vivante à la fois.
 
-## 5. Étape 0 — ressources exclusives (chantier porteur d'un jeton, ORCH)
+## 5. Étape 0 — ressources exclusives (session qui en touche une : jeton porté ou écriture R-3 déclarée ; toute ORCH)
 
 Re-vérifier l'état **réel** de chaque ressource exclusive concernée (base de
 données, déploiement, suite e2e…) par l'outillage disponible, avant tout

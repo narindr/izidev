@@ -19,14 +19,16 @@
 | P2 | Validé écran par écran avec {{PO}} | ☐ | |
 | P3 | Fonctionnel pour les utilisateurs internes | ☐ | |
 | P4 | Retours d'usage intégrés et re-prouvés | ☐ | |
-| P5 | Ouvert aux premiers utilisateurs réels | ☐ | |
-| P6 | Durcissement pré-production (revue sécurité, runbooks écrits) | ☐ | |
+| P5 | Durcissement pré-ouverture (checklist sécurité passée, runbooks écrits) | ☐ | |
+| P6 | Ouvert aux premiers utilisateurs réels | ☐ | |
 | P7 | GO-LIVE production | ☐ | |
 
-Chaque bascule vers P5+ suppose une recette (`docs/RECETTE_<date>.md`) dont le
-verdict appartient à {{PO}} ; P6/P7 supposent les runbooks
-([modèle](runbooks/TEMPLATE_RUNBOOK.md)) et la checklist de durcissement
-([cadrage/04_SECURITE_ACCES.md](cadrage/04_SECURITE_ACCES.md) §5).
+Chaque bascule de palier suppose une recette (`docs/RECETTE_<date>.md`) dont le
+verdict appartient à {{PO}}. Toute ouverture à de vrais utilisateurs (P6, P7)
+suppose le durcissement franchi — checklist de
+[cadrage/04_SECURITE_ACCES.md](cadrage/04_SECURITE_ACCES.md) §5 prouvée et
+runbooks écrits ([modèle](runbooks/TEMPLATE_RUNBOOK.md)) : c'est l'objet de P5,
+jamais un rattrapage d'après-coup.
 
 ## §2 — Distance au fonctionnel (à tenir à jour)
 

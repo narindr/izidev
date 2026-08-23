@@ -56,6 +56,7 @@ tout le reste exige une session :
 - [ ] Surfaces publiques re-vérifiées (§3 exhaustif — rien d'exposé par accident)
 - [ ] Self-service involontaire fermé (inscriptions, resets, uploads, API)
 - [ ] Défauts de configuration passés en revue (CORS, en-têtes, quotas, modes debug)
-- [ ] Scan de secrets vert sur l'historique complet ; clés tournées si doute
+- [ ] Scan de secrets vert sur l'historique complet (CI `secrets` lancée en
+      workflow_dispatch) ; clés tournées si doute
 - [ ] Comptes et données de test purgés ou neutralisés (preuve chiffrée)
 - [ ] Moindre privilège re-vérifié (aucun credential admin côté client)

@@ -49,8 +49,9 @@ suit `methode/`, on corrige le subordonné — dans la même PR.
 
 ## §4 — Interdits
 
-- ❌ Anglais dans `methode/` — français intégral (M-001) ; anglicismes tolérés
-  uniquement pour les termes d'outillage (repo, PR, merge, skill…).
+- ❌ Anglais dans `methode/`, `template/` et `guides/` — français intégral
+  (M-001) ; seules exceptions : les anglicismes d'outillage (repo, PR, merge,
+  skill…) et la section « About » du README.
 - ❌ Duplication de contenu entre documents.
 - ❌ Lien vers un fichier du repo autrement qu'en **relatif** Markdown — la CI
   les vérifie ([.github/workflows/ci.yml](.github/workflows/ci.yml)). Les URLs
