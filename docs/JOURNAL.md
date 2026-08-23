@@ -44,3 +44,10 @@
   liens morts ; `cp -r` depuis un clone les préserve. README et guide
   corrigés : clone + `cp -r` en première option, degit renvoyé à la
   réparation du §3 du guide (fait daté du 2026-08-23).
+- **Évolution (M-010)** : sur demande du PO (souplesse pour l'IA sans
+  affaiblir les garde-fous), l'exploration (spike) devient un espace officiel
+  hors routes de livraison — déclarée en une ligne (objectif + limite de
+  temps), code jetable jamais mergé tel quel, apprentissage consigné (3-5
+  lignes), interdits absolus inchangés ; disponible à toute phase, y compris
+  avant le cadrage (stade « idée »). Répercutée dans methode/01 et 04,
+  template/AGENTS.md §5 et le guide de démarrage — même PR (§3.3).

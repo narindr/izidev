@@ -6,6 +6,25 @@
 
 ---
 
+> **SESSION 2026-08-23 (évolution) — EXPLORATION (SPIKE) OFFICIALISÉE (M-010) : code jetable autorisé à toute phase, y compris au stade « idée » — PROCHAINE ÉTAPE : premier projet avec le kit**
+
+**Livré (cette session, suite)** :
+
+- Décision **M-010**, demandée par le PO (garder de la souplesse pour l'IA
+  sans affaiblir les garde-fous) : l'exploration (spike) devient un espace
+  officiel hors routes de livraison — déclarée en une ligne, code jetable
+  jamais mergé tel quel, livrable = apprentissage consigné, interdits absolus
+  inchangés. Répercutée dans la même PR (règle de cohérence §3.3) :
+  [methode/01_CYCLE_DE_VIE.md](methode/01_CYCLE_DE_VIE.md) (section dédiée),
+  [methode/04_QUALITE.md](methode/04_QUALITE.md) (périmètre de la règle dure),
+  [template/AGENTS.md](template/AGENTS.md) §5, guide de démarrage (encadré
+  « partir d'une simple idée »).
+
+**Prochaines étapes** : inchangées — premier usage réel du kit ; traduction
+anglaise éventuelle.
+
+---
+
 > **SESSION 2026-08-23 (mise en service) — FRAMEWORK v1 SUR `main` : PR de consolidation mergée (la PR d'ouverture marquée mergée avec elle) · CI verte sur `main` · licence MIT confirmée (M-009) — PROCHAINE ÉTAPE : premier projet avec le kit**
 
 **Livré (cette session, suite)** :

@@ -5,6 +5,13 @@
 > [cycle de vie](../methode/01_CYCLE_DE_VIE.md), jusqu'à la première spec gelée.
 > Comptez une à deux heures pour les étapes 1 à 3 et 6, plus une session de
 > cadrage avec le PO pour les étapes 4 et 5.
+>
+> **Vous partez d'une simple idée ?** C'est prévu : la session de cadrage
+> (étapes 4-5) est justement l'exercice qui la rend concrète — vision, signal
+> de succès, paliers, non-objectifs — au prix d'une discussion, zéro code. Si
+> l'idée est encore trop floue pour être cadrée, explorez d'abord librement
+> (spike jetable : [cycle de vie](../methode/01_CYCLE_DE_VIE.md), M-010) et
+> copiez le kit le jour où UNE idée mérite un examen sérieux.
 
 ## 0. Prérequis
 

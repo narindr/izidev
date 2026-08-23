@@ -111,6 +111,13 @@ suit la source, on corrige le subordonné. Source amont périmée → bandeau
 devient une mini-spec dans la description de PR ; la checklist gelée AVANT le
 code et l'exécution réelle restent obligatoires. En cas de doute : voie complète.
 
+**Exploration (spike)** — pour apprendre avant de décider (tester une approche,
+une API, la faisabilité d'une idée) : déclarée en une ligne (objectif + limite
+de temps), code jetable sur branche `spike/<sujet>` ou hors repo — **jamais
+mergé tel quel** : ce qu'on garde repasse par une des deux voies ci-dessus.
+Livrable : 3-5 lignes d'apprentissage consignées ([docs/JOURNAL.md](docs/JOURNAL.md)
+ou la spec qui en découle). Les interdits (§10) s'appliquent inchangés.
+
 ## §6 — Environnement & données (à adapter au cadrage)
 
 1. **Environnement de dev commun** : {{ENV_DEV}} — ressource partagée entre
