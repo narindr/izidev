@@ -6,6 +6,29 @@
 
 ---
 
+> **SESSION 2026-08-23 (mise en service) — FRAMEWORK v1 SUR `main` : PR de consolidation mergée (la PR d'ouverture marquée mergée avec elle) · CI verte sur `main` · licence MIT confirmée (M-009) — PROCHAINE ÉTAPE : premier projet avec le kit**
+
+**Livré (cette session, suite)** :
+
+- **Merge** de la PR de consolidation sur GO du PO ; GitHub a marqué la PR
+  d'ouverture mergée automatiquement (ses commits sont dans `main`). CI `links`
+  verte sur `main` (run n°3).
+- **Licence MIT et copyright « narindr » confirmés par le PO** dans le chat,
+  re-consignés le jour même : décision **M-009** (lève la réserve de M-005).
+
+**Prochaines étapes** :
+
+1. Ménage manuel : supprimer sur GitHub les deux branches mergées
+   (`claude/dev-methodology-framework-tfaqdk`, `claude/izidev-repo-setup-f3tqza`)
+   — bouton « Delete branch » sur les PR ; les droits de push de la session de
+   consolidation ne le permettaient pas (§8.6).
+2. Premier usage réel : copier le kit (`npx degit narindr/izidev/template
+   mon-projet`) et dérouler [guides/DEMARRER_UN_PROJET.md](guides/DEMARRER_UN_PROJET.md).
+3. Traduction anglaise éventuelle (non décidée — le README porte déjà une
+   section « About » en anglais).
+
+---
+
 > **SESSION 2026-08-23 (consolidation) — REPO MIS EN ORDRE : CI `links` verte constatée sur la PR d'ouverture · audit exhaustif (9 findings corrigés) · M-008 consignée — PROCHAINE ÉTAPE : GO de merge du PO (+ confirmation licence MIT, M-005)**
 
 **Livré (cette session)** :

@@ -30,3 +30,11 @@
 - [méta] La branche de la PR d'ouverture est contenue telle quelle dans la PR de
   consolidation ; le remote ne gardera que `main` + branches à PR ouverte après
   merge (§8.6).
+- **Mise en service** (même jour) : PR de consolidation mergée sur GO du PO
+  (draft → ready → merge par l'agent, §8.4) ; la PR d'ouverture marquée mergée
+  automatiquement ; CI `links` verte sur `main`. **Licence MIT et copyright
+  « narindr » confirmés par le PO** — décision **M-009**, réserve de M-005
+  levée. Le framework v1 est opérationnel.
+- [méta] Suppression des branches mergées impossible depuis la session (droits
+  de push limités à sa branche) — reportée en action manuelle
+  ([SESSION_STATE.md](../SESSION_STATE.md)).
