@@ -1,7 +1,8 @@
 # Le cycle de vie d'un projet
 
 > **Ce que ce document régit :** la vue d'ensemble du cycle — les phases, le
-> pipeline d'artefacts, le choix entre voie complète et voie rapide.
+> pipeline d'artefacts, le choix entre voie complète et voie rapide, et
+> l'espace d'exploration (spike).
 > **Ce qu'il ne régit pas :** le détail de chaque phase — chaque section renvoie au
 > document qui fait foi ([02_ARTEFACTS.md](02_ARTEFACTS.md) pour les artefacts,
 > [04_QUALITE.md](04_QUALITE.md) pour la règle dure, [06_PARALLELISME.md](06_PARALLELISME.md)
@@ -161,6 +162,30 @@ doute : voie complète.** Leçon de l'écosystème 2026 (relevée le 2026-07-05)
 n'a introduit sa voie rapide qu'en v6, après les critiques sur sa lourdeur ; Kiro
 propose un « Quick Plan » **sans gate**, que la méthode rejette — la voie rapide
 d'IZIDEV réduit la cérémonie, jamais le gel de la checklist.
+
+## L'exploration (spike) — hors routes
+
+Les deux routes régissent le code **destiné à `main`**. L'exploration — le
+« spike » — est l'espace assumé du code qui n'y est PAS destiné : apprendre
+avant de décider — tester une approche, une API, la faisabilité d'une idée.
+Elle est disponible **à toute phase, y compris avant le cadrage** : au stade
+« idée », un spike sert précisément à vérifier qu'une intuition tient avant de
+lui payer une session de cadrage (M-010).
+
+Quatre règles, aucune cérémonie :
+
+1. **Déclarée en une ligne avant de commencer** — objectif + limite de temps
+   (dans le chat ; dans le journal si le repo existe déjà).
+2. **Code jetable, clairement séparé** : branche `spike/<sujet>`, répertoire
+   hors repo ou bac à sable — **jamais mergé tel quel sur `main`**. Ce qui
+   mérite d'être gardé est re-fait par une des deux routes ; le spike sert
+   alors de brouillon, pas de livraison.
+3. **Le livrable est l'apprentissage, pas le code** : 3 à 5 lignes consignées
+   (journal, ou directement la spec qui en découle) — ce qui marche, ce qui ne
+   marche pas, la décision que ça éclaire. Un spike non consigné n'a pas existé.
+4. **Les interdits absolus s'appliquent inchangés** : secrets, production,
+   dépense, données réelles, message externe. La liberté porte sur la forme du
+   travail, jamais sur l'irréversible.
 
 ## Tableau récapitulatif : phase × artefacts × qui
 

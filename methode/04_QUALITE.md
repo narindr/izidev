@@ -8,7 +8,9 @@
 > [02_ARTEFACTS.md](02_ARTEFACTS.md) et le
 > [template de spec](../template/docs/specs/TEMPLATE_SPEC.md)), la PR comme
 > dossier de preuve (voir [05_GIT_PR.md](05_GIT_PR.md)), la qualité visuelle
-> et les états d'interface (voir [11_DESIGN_PRODUIT.md](11_DESIGN_PRODUIT.md)).
+> et les états d'interface (voir [11_DESIGN_PRODUIT.md](11_DESIGN_PRODUIT.md)),
+> ni le code d'exploration jetable, qui ne vise jamais `main`
+> ([01_CYCLE_DE_VIE.md](01_CYCLE_DE_VIE.md), « L'exploration (spike) », M-010).
 
 ## 1. La règle dure : spec → checklist gelée → exécution réelle
 
