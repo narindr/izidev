@@ -16,6 +16,7 @@
 | **M-006** | **Numérotation des décisions projet** — décisions transverses = série centrale attribuée par l'ORCH ou par la session unique active ; décisions locales à une spec = préfixées par la spec (ex. `D-S07-2`), consolidées par l'ORCH — correction des collisions de numéros constatées sur le projet pilote (sessions parallèles). 2026-07-05. | [methode/02_ARTEFACTS.md](../methode/02_ARTEFACTS.md) |
 | **M-007** | **SESSION_STATE borné avec archivage** — bloc courant + 5 derniers blocs au maximum ; au-delà, archivage mensuel vers `docs/archive/SESSION_STATE_AAAA-MM.md` — correction de la dérive du projet pilote (2 000+ lignes dans le fichier lu en premier à chaque session). 2026-07-05. | [methode/02_ARTEFACTS.md](../methode/02_ARTEFACTS.md) · [SESSION_STATE.md](../SESSION_STATE.md) |
 | **M-008** | **Crédits BMAD complétés** — précise M-004 : outre les quatre patterns structurants, IZIDEV adapte de BMAD la liste des huit pièges, la structure en trois chasseurs, le menu d'élicitation (qualité) et la dégradation gracieuse des skills (multi-outils) ; le manifeste liste désormais les deux niveaux d'emprunt — correction d'un décompte fermé (« quatre patterns ») contredit par les crédits des documents 04 et 08. 2026-08-23. | [methode/00_MANIFESTE.md](../methode/00_MANIFESTE.md) · [methode/04_QUALITE.md](../methode/04_QUALITE.md) |
+| **M-009** | **Licence MIT confirmée** — le PO lève la réserve de M-005 : licence MIT et copyright « narindr » confirmés tels quels. PO, 2026-08-23. | [LICENSE](../LICENSE) |
 
 ## Leçons (pièges à ne pas re-payer)
 
